@@ -1,0 +1,99 @@
+---
+import "../styles/global.css";
+---
+
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontak - Geprek Mbak Eka</title>
+  </head>
+
+  <body class="bg-gray-50">
+
+    <!-- Navbar -->
+    <nav class="flex justify-between items-center px-6 md:px-10 py-4 bg-red-500 text-white shadow-md">
+      <h1 class="text-xl font-bold">🍗 Geprek Mbak Eka</h1>
+
+      <div class="space-x-4">
+        <a href="/" class="hover:underline">Beranda</a>
+        <a href="/menu" class="hover:underline">Menu</a>
+        <a href="/kontak" class="underline font-semibold">Kontak</a>
+      </div>
+    </nav>
+
+    <!-- Header -->
+    <section class="text-center py-16 bg-gradient-to-r from-red-500 to-orange-400 text-white">
+      <h1 class="text-4xl md:text-5xl font-bold mb-3">Hubungi Kami</h1>
+      <p>Pesan sekarang atau datang langsung ke tempat kami 🔥</p>
+    </section>
+
+    <!-- Content -->
+    <section class="p-8 md:p-12 grid md:grid-cols-2 gap-10">
+
+      <!-- INFO -->
+      <div class="space-y-6">
+
+        <div class="bg-white p-6 rounded-xl shadow-md">
+          <h2 class="text-xl font-bold mb-3">📍 Alamat</h2>
+          <p>Bandar Lampung</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow-md">
+          <h2 class="text-xl font-bold mb-3">📞 Kontak</h2>
+          <p>0812-3456-7890</p>
+
+          <a href="https://wa.me/6281234567890?text=Saya mau pesan ayam geprek"
+             class="inline-block mt-3 bg-green-500 text-white px-5 py-2 rounded-lg hover:bg-green-600">
+            Chat WhatsApp
+          </a>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow-md">
+          <h2 class="text-xl font-bold mb-3">🕒 Jam Buka</h2>
+          <p>Senin - Minggu</p>
+          <p>10:00 - 22:00</p>
+        </div>
+
+      </div>
+
+      <!-- FORM -->
+      <div class="bg-white p-6 rounded-xl shadow-md">
+        <h2 class="text-xl font-bold mb-4">💬 Kirim Pesan</h2>
+
+        <form class="space-y-4">
+          <input
+            type="text"
+            placeholder="Nama"
+            class="w-full border rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-red-400"
+          />
+
+          <input
+            type="email"
+            placeholder="Email"
+            class="w-full border rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-red-400"
+          />
+
+          <textarea
+            rows="4"
+            placeholder="Pesan..."
+            class="w-full border rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-red-400"
+          ></textarea>
+
+          <button
+            type="submit"
+            class="w-full bg-red-500 text-white py-2 rounded-lg hover:bg-red-600 transition">
+            Kirim Pesan
+          </button>
+        </form>
+      </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-8 text-center text-sm">
+      <p>© 2026 Geprek Mbak Eka</p>
+    </footer>
+
+  </body>
+</html>
